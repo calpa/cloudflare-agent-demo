@@ -11,8 +11,8 @@
     "workers-ai-provider": "^0.3.0"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.8.24",
+    "@cloudflare/vitest-pool-workers": "^0.12.5",
     "vitest": "3.0.9",
-    "wrangler": "^4.4.0"
+    "wrangler": "^4.59.3"
   }
 }
